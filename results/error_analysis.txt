@@ -1,0 +1,12 @@
+actual=neutral  predicted=positive | Lisa J is amazing the guy not so much.
+actual=neutral  predicted=positive | what's the best way to get your tickets? Print off at home or go to check in desk?
+actual=positive predicted=negative | me too. Despite the chaos, I'm still grateful for a flight home ✈️
+actual=neutral  predicted=negative | of course weather was a joke 43 beats 5 degrees in PHL! ⛄️☀️
+actual=positive predicted=negative | already booked my tickets for August 20th-30th! Can't wait for my vacation!
+actual=neutral  predicted=negative | about time! mobileboarding is a must!
+actual=neutral  predicted=negative | call Gate D9 in CLT and get me on this flight
+actual=neutral  predicted=positive | Thank you for the response. When I book I've tried my AA number and my US Airways number and each time it doesn't pick it up
+actual=neutral  predicted=negative | well I'm not sure I'm that bold! lol or are you saying you didn't believe me?? :P
+actual=positive predicted=neutral  | My boyfriend and I have LOVED since 2009 & it would be so awesome to go to Vegas event. Any way you can help?
+actual=negative predicted=neutral  | Listen, learn & do this: Remove your PQD requirement. It is insulting. ^HA
+actual=negative predicted=neutral  | yea but I was hoping to avoid the ticket difference amount as a birthday courtesy? flysouthwest lovesouthwest mybday

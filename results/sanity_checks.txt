@@ -1,0 +1,5 @@
+positive  | The boarding was smooth and the crew were so kind to every passenger.
+negative  | I waited five hours at the gate and nobody told us anything.
+neutral   | Is there a direct flight from Nairobi to Dubai tomorrow morning?
+negative  | The seats were not comfortable and the food was not good.
+positive  | Wow, lost my bag again. Thanks a lot for the amazing service.
