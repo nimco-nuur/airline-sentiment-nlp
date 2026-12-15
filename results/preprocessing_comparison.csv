@@ -1,0 +1,5 @@
+Preprocessing,CV Macro F1,Std
+"unigrams, keep all words",0.7227,0.0101
+"unigrams + bigrams, keep all words",0.7374,0.0113
+"unigrams, english stopwords (removes 'not')",0.7015,0.0044
+"unigrams, stopwords but KEEP negations",0.7084,0.0075
