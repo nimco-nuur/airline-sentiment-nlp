@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Airline Sentiment</title></head>
+<body style="font-family:sans-serif;max-width:600px;margin:40px auto">
+  <h2>Airline Tweet Sentiment</h2>
+  <textarea id="text" rows="4" style="width:100%" placeholder="Write a tweet..."></textarea>
+  <button onclick="go()">Predict</button>
+  <h3 id="out"></h3>
+  <script>
+    async function go() {
+      const r = await fetch("http://127.0.0.1:8000/predict", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({text: document.getElementById("text").value})
+      });
+      const d = await r.json();
+      document.getElementById("out").textContent = "Sentiment: " + d.sentiment;
+    }
+  </script>
+</body>
+</html>

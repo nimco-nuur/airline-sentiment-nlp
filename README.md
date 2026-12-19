@@ -125,3 +125,13 @@ Limitations: the model reads word counts, so it does not understand sarcasm or m
 requests without sentiment words are often confused with complaints, and some human labels are debatable. The tweets are
 from 2015 and cover six US airlines, so new slang or other regions may work worse. Only `C` was tuned; other settings
 (n-gram range, vocabulary size) and transformer models were not explored.
+
+
+## Web demo (optional)
+
+```bash
+uvicorn --app-dir src api:app --reload
+```
+
+Then open `frontend/index.html` in your browser and write a tweet.
+API docs: http://127.0.0.1:8000/docs
